@@ -1,0 +1,76 @@
+
+> tauri-app@0.1.0 dev
+> vite dev
+
+
+  VITE v6.4.2  ready in 1115 ms
+
+  ➜  Local:   http://localhost:1420/
+3:14:05 AM [vite] (client) ✨ new dependencies optimized: @tauri-apps/api/core
+3:14:05 AM [vite] (client) ✨ optimized dependencies changed. reloading
+3:15:24 AM [vite] (client) hmr update /src/routes/+page.svelte, /src/routes/+page.svelte?svelte&type=style&lang.css
+3:15:24 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/2.js
+3:15:24 AM [vite] (client) page reload .svelte-kit/generated/client/app.js
+3:15:49 AM [vite] (client) hmr update /src/routes/+page.svelte, /src/routes/+page.svelte?svelte&type=style&lang.css
+3:15:49 AM [vite] (client) hmr update /src/routes/+page.svelte, /src/routes/+page.svelte?svelte&type=style&lang.css
+3:15:49 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/2.js
+3:15:49 AM [vite] (client) page reload .svelte-kit/generated/client/app.js
+3:17:29 AM [vite] (client) ✨ new dependencies optimized: lucide-svelte
+3:17:29 AM [vite] (client) ✨ optimized dependencies changed. reloading
+3:17:32 AM [vite-plugin-svelte] src/routes/dashboard/+page.svelte:239:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+3:17:32 AM [vite-plugin-svelte] src/routes/dashboard/+page.svelte:250:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+3:17:32 AM [vite-plugin-svelte] src/routes/dashboard/+page.svelte:260:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+3:18:19 AM [vite] (client) hmr update /src/routes/setup/+page.svelte
+3:18:46 AM [vite] (client) Pre-transform error: Failed to resolve import "/navigation" from "src/routes/setup/+page.svelte". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/routes/setup/+page.svelte:4:23
+  6  |  import { invoke } from '@tauri-apps/api/core';
+  7  |  import { onMount } from 'svelte';
+  8  |  import { goto } from '/navigation';
+     |                        ^
+  9  |  import { isSetup, isAuthenticated } from '/stores/auth';
+  10 |  import { ShieldAlert, ShieldCheck, Lock, Info } from 'lucide-svelte';
+3:18:46 AM [vite] Internal server error: Failed to resolve import "/navigation" from "src/routes/setup/+page.svelte". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /app/src/routes/setup/+page.svelte:4:23
+  6  |  import { invoke } from '@tauri-apps/api/core';
+  7  |  import { onMount } from 'svelte';
+  8  |  import { goto } from '/navigation';
+     |                        ^
+  9  |  import { isSetup, isAuthenticated } from '/stores/auth';
+  10 |  import { ShieldAlert, ShieldCheck, Lock, Info } from 'lucide-svelte';
+      at TransformPluginContext._formatLog (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42553:41)
+      at TransformPluginContext.error (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42550:16)
+      at normalizeUrl (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:40529:23)
+      at async file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:40648:37
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:40575:7)
+      at async EnvironmentPluginContainer.transform (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42348:18)
+      at async loadAndTransform (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:35740:27)
+      at async viteTransformMiddleware (file:///app/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:37264:24)
+3:19:29 AM [vite] (client) hmr update /src/routes/setup/+page.svelte
+3:22:54 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/0.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/0.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/1.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/2.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/3.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/8.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/app.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/client/matchers.js
+3:23:44 AM [vite] (ssr) page reload .svelte-kit/generated/server/internal.js
+3:23:44 AM [vite] (client) page reload .svelte-kit/generated/root.js
+3:23:44 AM [vite] (ssr) page reload .svelte-kit/generated/root.js
+3:24:07 AM [vite] (client) page reload build/index.html
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/0.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/1.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/2.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/3.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/nodes/8.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/app.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/client/matchers.js
+3:29:05 AM [vite] (ssr) page reload .svelte-kit/generated/server/internal.js
+3:29:05 AM [vite] (client) page reload .svelte-kit/generated/root.js
+3:29:05 AM [vite] (ssr) page reload .svelte-kit/generated/root.js
